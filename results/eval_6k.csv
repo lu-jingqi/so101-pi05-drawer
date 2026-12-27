@@ -1,0 +1,11 @@
+checkpoint,episode,opened,grasped,placed,closed,success,note
+6k,0,1,1,0,0,0,box not placed; drawer jammed
+6k,1,1,1,1,1,1,
+6k,2,1,1,1,1,1,3 grasp attempts
+6k,3,1,1,1,1,1,grasp retried
+6k,4,1,1,1,1,1,slight jam while closing
+6k,5,1,1,1,1,1,
+6k,6,1,1,1,1,1,
+6k,7,1,1,1,1,1,
+6k,8,1,1,1,1,1,
+6k,9,1,1,1,1,1,
