@@ -1,6 +1,6 @@
 # π0.5 on SO-101: Open a Drawer, Put an Object In, Close It
 
-[中文](README.zh-CN.md) · [Reproduce](REPRODUCE.md)
+[中文](README.zh-CN.md) · [Reproduce](REPRODUCE.md) · [6K model](https://huggingface.co/jingqi-lu/pi05_drawer_v1_6k) · [Training data (50 demos)](https://huggingface.co/datasets/jingqi-lu/so101_drawer_earplug) · [Evaluation data (10 trials)](https://huggingface.co/datasets/jingqi-lu/rollout_drawer_v2_6k)
 
 ![rollouts](assets/rollout_drawer_v1_6k.gif)
 
@@ -87,15 +87,6 @@ Per-trial log: [`results/eval_6k.csv`](results/eval_6k.csv).
 - Evaluate the 2000/4000-step checkpoints with the same protocol.
 - Out-of-distribution positions as a separate test set.
 - Try real2sim2real.
-
-## Assets on the Hugging Face Hub
-
-| Asset | ID |
-|---|---|
-| Base model | `lerobot/pi05_base` |
-| Training data | `jingqi-lu/so101_drawer_earplug` |
-| Fine-tuned checkpoints | `jingqi-lu/pi05_drawer_v1_2k`, `_4k`, `_6k` |
-| Evaluation rollouts (6k) | `jingqi-lu/rollout_drawer_v2_6k` |
 
 ## Acknowledgements
 

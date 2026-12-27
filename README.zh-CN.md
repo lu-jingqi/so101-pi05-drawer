@@ -1,6 +1,6 @@
 # 在 SO-101 上微调 π0.5：拉开抽屉、放入物品、关上抽屉
 
-[English](README.md) · [复现步骤](REPRODUCE.zh-CN.md)
+[English](README.md) · [复现步骤](REPRODUCE.zh-CN.md) · [6K 模型](https://huggingface.co/jingqi-lu/pi05_drawer_v1_6k) · [训练集（50 条示范）](https://huggingface.co/datasets/jingqi-lu/so101_drawer_earplug) · [评测集（10 次真机测试）](https://huggingface.co/datasets/jingqi-lu/rollout_drawer_v2_6k)
 
 ![rollouts](assets/rollout_drawer_v1_6k.gif)
 
@@ -87,15 +87,6 @@
 - 用同一套协议评测 2000 / 4000 步 checkpoint。
 - 把示范范围外的位置单独作为一组测试。
 - 尝试 Real2sim2real。
-
-## Hugging Face 上的资源
-
-| 资源              | ID                                        |
-| --------------- | ----------------------------------------- |
-| 基础模型            | `lerobot/pi05_base`                       |
-| 训练数据            | `jingqi-lu/so101_drawer_earplug`          |
-| 微调后的 checkpoint | `jingqi-lu/pi05_drawer_v1_2k`、`_4k`、`_6k` |
-| 评测录像（6k）        | `jingqi-lu/rollout_drawer_v2_6k`          |
 
 ## 致谢
 
